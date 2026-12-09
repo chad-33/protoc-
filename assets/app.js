@@ -333,8 +333,8 @@ window.addEventListener('hashchange', route);
 
 /* ---------------------------------------------------------- libellés adaptatifs */
 const setPlaceholder = () => {
-  q.placeholder = window.innerWidth < 760
-    ? 'Rechercher…' : 'Rechercher un protocole, une molécule, un mécanisme…';
+  q.placeholder = window.innerWidth < 960
+    ? 'Rechercher une molécule, un protocole…' : 'Rechercher un protocole, une molécule, un mécanisme…';
 };
 setPlaceholder();
 window.addEventListener('resize', setPlaceholder);

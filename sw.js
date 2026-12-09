@@ -2,7 +2,7 @@
    Stratégie « réseau d'abord » : en ligne, chaque fichier est relu sur le serveur
    (revalidé, sans copie périmée), puis copié dans le cache ; hors ligne, la copie sert.
    Les mises à jour publiées apparaissent donc à la prochaine ouverture, sans rien faire. */
-const V = 'protoc-v2';
+const V = 'protoc-v3';
 const ASSETS = [
   '.', 'index.html', 'manifest.webmanifest',
   'assets/app.css', 'assets/app.js', 'assets/logo.js', 'assets/index.json',

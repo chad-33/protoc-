@@ -337,8 +337,11 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
   .searchbox{max-width:none}
 }
 @media (max-width:640px){
-  :root{--head-h:60px}
+  :root{--head-h:119px}
   .wrap,.bar-in{padding:0 var(--s4)}
+  .bar-in{height:auto;flex-wrap:wrap;row-gap:10px;padding-top:10px;padding-bottom:10px}
+  .brandmark{align-self:center;min-height:var(--tap);align-items:center}
+  .searchbox{order:5;flex:1 0 100%}
   .doc{padding:var(--s5) var(--s4) var(--s7)}
   body{font-size:16px;line-height:26px}
   h1{font-size:32px;line-height:38px}
@@ -347,8 +350,8 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
   .lead{font-size:18px;line-height:28px}
   .section{padding:var(--s7) 0}
   .brandmark .by{display:none}
-  .logo{display:none}
-  .logo.sym{display:block}
+  .logo{height:30px}
+  .brandmark .pn{font-size:17px}
   table{font-size:14px}
   th,td{padding:10px 12px}
   figure.fig{padding:var(--s4)}
