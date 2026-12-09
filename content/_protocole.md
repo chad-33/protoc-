@@ -1,8 +1,4 @@
-&#91;image: Interalgo, centre d’algologie interventionnelle\]
-
 # Protocole médicamenteux — douleur chronique, transitionnelle et neuropathique
-
-Nov 23, 2026 · @Gregoire CHADEFAUX
 
 **Code couleur** — 1re ligne sauge · 2e ligne bleu · 3e ligne ambre, dont les recours en structure douleur · Non recommandé gris. Il est repris dans l’algorithme, le tableau d’efficacité et les fiches molécules.
 
