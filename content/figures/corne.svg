@@ -1,0 +1,49 @@
+<svg viewBox="0 0 860 400" role="img" aria-label="Porte de la corne dorsale : l'interneurone inhibiteur de la lame II bloque la voie A bêta vers l'interneurone PKC gamma et la lame I ; sa défaillance ouvre la voie de l'allodynie mécanique.">
+<defs><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-ink"/></marker>
+<marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-point"/></marker></defs>
+
+<rect x="300" y="70" width="260" height="260" rx="4" class="horn"/>
+<line class="s-line" x1="300" y1="112" x2="560" y2="112"/>
+<line class="s-line" x1="300" y1="162" x2="560" y2="162"/>
+<line class="s-line" x1="300" y1="232" x2="560" y2="232"/>
+<text x="316" y="98" class="lab k">Lame I</text>
+<text x="316" y="142" class="lab k">Lame II</text>
+<text x="316" y="200" class="lab k">Lames III–IV</text>
+<text x="316" y="272" class="lab k">Lame V</text>
+
+<text x="24" y="104" class="lab k">Aδ · C</text>
+<text x="24" y="122" class="lab mut">message nociceptif</text>
+<path class="s-ink w3" d="M110 112 C210 112,330 98,408 92"/>
+<text x="24" y="246" class="lab k brand">Aβ</text>
+<text x="24" y="264" class="lab mut">tact, bas seuil</text>
+<path class="s-brand" style="stroke-width:5" d="M110 254 C220 254,340 212,392 200"/>
+
+<circle cx="420" cy="92" r="11" class="f-ink"/>
+<circle cx="400" cy="140" r="10" class="f-ok"/>
+<circle cx="400" cy="200" r="10" class="f-point"/>
+<circle cx="440" cy="276" r="11" class="f-ink"/>
+
+<path class="s-point w3" d="M404 190 C410 158,414 124,416 106" marker-end="url(#a2)"/>
+<path class="s-ok w2" d="M400 150 L406 162"/>
+<path class="s-ok" style="stroke-width:4" d="M390 166 L424 166"/>
+
+<path class="s-ink w2" d="M431 86 C470 58,506 46,546 42" marker-end="url(#a1)"/>
+
+<line class="s-line" x1="431" y1="92" x2="572" y2="104"/>
+<text x="580" y="100" class="lab k">Neurone de projection</text>
+<text x="580" y="118" class="lab mut">NS, lame I → thalamus, PAG</text>
+<line class="s-line" x1="411" y1="140" x2="572" y2="152"/>
+<text x="580" y="148" class="lab k ok">Interneurone inhibiteur</text>
+<text x="580" y="166" class="lab mut">parvalbumine, dynorphine · GABA, glycine</text>
+<line class="s-line" x1="411" y1="200" x2="572" y2="206"/>
+<text x="580" y="202" class="lab k point">Interneurone PKCγ</text>
+<text x="580" y="220" class="lab mut">voie de l'allodynie mécanique</text>
+<line class="s-line" x1="452" y1="276" x2="572" y2="272"/>
+<text x="580" y="268" class="lab k">WDR</text>
+<text x="580" y="286" class="lab mut">codage d'intensité, convergence</text>
+<text x="580" y="40" class="lab k">Faisceau spinothalamique</text>
+<text x="580" y="58" class="lab mut">croisement commissural, 1 à 2 segments</text>
+
+<text x="300" y="362" class="lab k point">Perte de KCC2 ou lésion nerveuse : la porte s'ouvre</text>
+<text x="300" y="380" class="lab mut">l'afférence Aβ atteint la lame I — le toucher devient douleur</text>
+</svg>

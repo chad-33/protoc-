@@ -1,0 +1,49 @@
+<svg viewBox="0 0 860 330" role="img" aria-label="Quatre étapes du nocicepteur : transduction dans le tissu, conduction par les fibres A bêta, A delta et C, corps cellulaires du ganglion spinal, terminaison dans les lames de la corne dorsale.">
+<text x="24" y="28" class="lab k brand">1 · Transduction</text>
+<text x="190" y="28" class="lab k brand">2 · Conduction</text>
+<text x="454" y="28" class="lab k brand">3 · Ganglion spinal</text>
+<text x="620" y="28" class="lab k brand">4 · Terminaison spinale</text>
+
+<rect x="26" y="64" width="14" height="190" rx="2" class="skin"/>
+<path class="s-ink w2" d="M40 110 C80 118,112 142,150 160"/>
+<path class="s-ink w2" d="M40 160 L150 160"/>
+<path class="s-ink w2" d="M40 210 C80 202,112 178,150 160"/>
+<circle cx="66" cy="122" r="5" class="f-point"/>
+<circle cx="66" cy="160" r="5" class="f-point"/>
+<circle cx="66" cy="198" r="5" class="f-point"/>
+<text x="24" y="276" class="lab k">Terminaisons libres</text>
+<text x="24" y="294" class="lab mut">TRPV1 · Piezo2 · ASIC3 · P2X3</text>
+
+<path class="s-brand" style="stroke-width:5" d="M170 110 L440 110"/>
+<path class="s-ink w3" d="M170 170 L440 170"/>
+<path class="s-mut dash" d="M170 230 L440 230"/>
+<text x="190" y="100" class="lab k brand">Aβ · 35–75 m/s</text>
+<text x="190" y="132" class="lab mut">tact, vibration</text>
+<text x="190" y="160" class="lab k">Aδ · 5–30 m/s</text>
+<text x="190" y="192" class="lab mut">première douleur, piqûre</text>
+<text x="190" y="220" class="lab k mut">C · 0,5–2 m/s</text>
+<text x="190" y="252" class="lab mut">seconde douleur, brûlure</text>
+<text x="190" y="318" class="lab">Nav1.7 amplifie · Nav1.8 conduit · Nav1.9 règle le seuil</text>
+
+<ellipse cx="500" cy="170" rx="46" ry="78" class="ganglion"/>
+<path class="s-brand" style="stroke-width:5" d="M440 110 L560 110"/>
+<path class="s-ink w3" d="M440 170 L560 170"/>
+<path class="s-mut dash" d="M440 230 L560 230"/>
+<circle cx="500" cy="110" r="11" class="f-brand"/>
+<circle cx="500" cy="170" r="11" class="f-ink"/>
+<circle cx="500" cy="230" r="11" class="f-mut"/>
+<text x="430" y="48" class="lab mut">corps cellulaires, jonction en T</text>
+
+<path class="s-brand" style="stroke-width:5" d="M560 110 C586 110,594 158,620 176"/>
+<path class="s-ink w3" d="M560 170 C588 170,594 98,620 84"/>
+<path class="s-mut dash" d="M560 230 C590 230,594 140,620 122"/>
+<path class="horn" d="M620 66 C700 58,768 72,792 108 C816 146,814 218,784 254 C754 290,688 292,648 272 C626 260,620 222,620 180Z"/>
+<line class="s-line" x1="621" y1="104" x2="794" y2="104"/>
+<line class="s-line" x1="620" y1="142" x2="806" y2="142"/>
+<line class="s-line" x1="620" y1="212" x2="790" y2="212"/>
+<text x="636" y="92" class="lab k">I</text>
+<text x="636" y="130" class="lab k">II</text>
+<text x="636" y="184" class="lab k">III–IV</text>
+<text x="636" y="244" class="lab k">V</text>
+<text x="600" y="318" class="lab mut">Aδ, C → I–II · Aβ → III–IV · WDR → V</text>
+</svg>

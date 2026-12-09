@@ -1,0 +1,33 @@
+<svg viewBox="0 0 680 400" role="img" aria-label="Voies ascendantes : le système latéral porte la discrimination sensorielle, le système médian porte le désagrément et l'apprentissage aversif.">
+<defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-ink"/></marker></defs>
+<path class="horn" d="M40 330 C96 318,142 328,156 352 C168 374,150 392,116 392 C76 392,44 366,40 344Z"/>
+<text x="40" y="310" class="lab k">Corne dorsale</text>
+<rect x="170" y="36" width="230" height="200" rx="4" class="panel-b"/>
+<rect x="420" y="36" width="246" height="200" rx="4" class="panel-p"/>
+<text x="186" y="62" class="lab k">Système latéral</text>
+<text x="186" y="80" class="lab mut">où, quoi, combien</text>
+<text x="436" y="62" class="lab k">Système médian</text>
+<text x="436" y="80" class="lab mut">désagrément, urgence, apprentissage</text>
+<circle cx="214" cy="140" r="11" class="f-brand"/>
+<text x="232" y="136" class="lab k">Thalamus VPL</text>
+<text x="232" y="154" class="lab mut">spinothalamique latéral</text>
+<circle cx="214" cy="200" r="11" class="f-ink"/>
+<text x="232" y="196" class="lab k">S1 · S2 · insula postérieure</text>
+<text x="232" y="214" class="lab mut">stimulation directe : douleur évoquée</text>
+<path class="s-ink w2" d="M214 151 L214 189" marker-end="url(#arr2)"/>
+<circle cx="462" cy="128" r="11" class="f-brand"/>
+<text x="480" y="124" class="lab k">Parabrachial · thalamus MD</text>
+<circle cx="462" cy="176" r="11" class="f-ink"/>
+<text x="480" y="172" class="lab k">Cingulaire · insula antérieure</text>
+<circle cx="462" cy="214" r="11" class="f-point"/>
+<text x="480" y="210" class="lab k">Amygdale · mésolimbique</text>
+<text x="480" y="228" class="lab mut">apprentissage aversif</text>
+<path class="s-ink w2" d="M462 139 L462 165" marker-end="url(#arr2)"/>
+<path class="s-ink w2" d="M462 187 L462 203" marker-end="url(#arr2)"/>
+<path class="s-ink w3" d="M132 318 C150 250,150 180,186 150" marker-end="url(#arr2)"/>
+<path class="s-ink w3" d="M146 324 C300 300,392 220,436 150" marker-end="url(#arr2)"/>
+<text x="60" y="258" class="lab k">Quadrant</text>
+<text x="60" y="276" class="lab k">antérolatéral</text>
+<text x="40" y="392" class="lab mut">Cordotomie antérolatérale, myélotomie commissurale : douleur cancéreuse</text>
+<text x="52" y="366" class="lab mut">Lames I et V</text>
+</svg>

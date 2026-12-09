@@ -1,0 +1,33 @@
+<svg viewBox="0 0 680 400" role="img" aria-label="Contrôles descendants : la PAG projette sur le RVM dont les cellules OFF inhibent et les cellules ON facilitent la transmission spinale ; le locus coeruleus inhibe par voie noradrénergique.">
+<defs><marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-ink"/></marker></defs>
+<rect x="150" y="26" width="380" height="54" rx="4" class="panel-b"/>
+<text x="340" y="50" class="lab k" text-anchor="middle">Préfrontal · cingulaire · amygdale</text>
+<text x="340" y="68" class="lab mut" text-anchor="middle">attention, humeur, catastrophisme, attente · placebo et nocebo</text>
+<circle cx="340" cy="136" r="14" class="f-brand"/>
+<text x="366" y="132" class="lab k">PAG</text>
+<text x="366" y="150" class="lab mut">substance grise périaqueducale · opioïdes : désinhibition</text>
+<path class="s-ink w2" d="M340 82 L340 120" marker-end="url(#arr3)"/>
+<rect x="236" y="194" width="208" height="92" rx="4" class="panel-s"/>
+<text x="340" y="216" class="lab k" text-anchor="middle">RVM</text>
+<circle cx="288" cy="244" r="11" class="f-ok"/>
+<text x="288" y="274" class="lab k ok" text-anchor="middle">Cellules OFF</text>
+<circle cx="392" cy="244" r="11" class="f-point"/>
+<text x="392" y="274" class="lab k point" text-anchor="middle">Cellules ON</text>
+<path class="s-ink w2" d="M340 150 L340 188" marker-end="url(#arr3)"/>
+<circle cx="110" cy="206" r="12" class="f-brand"/>
+<text x="20" y="180" class="lab k">Locus coeruleus</text>
+<text x="20" y="198" class="lab mut">noradrénaline · α2 spinaux</text>
+<path class="s-ok w2" d="M110 218 C110 280,160 316,214 326" marker-end="url(#arr3)"/>
+<path class="s-ok w3" d="M288 288 C288 308,302 318,322 326" marker-end="url(#arr3)"/>
+<path class="s-point w3" d="M392 288 C392 308,378 318,358 326" marker-end="url(#arr3)"/>
+<path class="horn" d="M250 336 C320 324,400 330,428 352 C450 372,420 392,340 392 C262 392,246 366,250 348Z"/>
+<text x="340" y="366" class="lab k" text-anchor="middle">Corne dorsale · gain</text>
+<text x="20" y="252" class="lab mut">Sérotonine bidirectionnelle :</text>
+<text x="20" y="270" class="lab mut">5-HT1/7 inhibent, 5-HT3 facilite</text>
+<text x="490" y="206" class="lab k">CIDN · CPM</text>
+<text x="490" y="224" class="lab mut">boucle spino-bulbo-spinale</text>
+<text x="490" y="242" class="lab mut">déficitaire dans la douleur</text>
+<text x="490" y="260" class="lab mut">chronique</text>
+<text x="490" y="300" class="lab k point">Chronicisation et HIO :</text>
+<text x="490" y="318" class="lab mut">bascule vers la facilitation</text>
+</svg>
