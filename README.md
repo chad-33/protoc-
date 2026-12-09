@@ -14,6 +14,7 @@ s&rsquo;installe sur iPhone et sur Mac comme une application, et reste consultab
 | Protocole médicamenteux — douleur chronique, transitionnelle et neuropathique | 7 | 23 novembre 2026 |
 | Récepteurs opioïdes — pharmacodynamie et applications périopératoires | 9 | 30 novembre 2026 |
 | Neurophysiologie de la douleur | 10 | 3 novembre 2026 |
+| Semaine type d&rsquo;Interalgo (organisation) | 2 | 9 décembre 2026 |
 
 ## Mise en ligne
 
@@ -28,6 +29,16 @@ Le fichier `.nojekyll` est nécessaire : il empêche GitHub de retraiter le doss
 - **iPhone, iPad** : ouvrir le site dans Safari, bouton Partager, « Sur l&rsquo;écran d&rsquo;accueil ».
 - **Mac** : dans Safari, menu Fichier, « Ajouter au Dock ». Dans Chrome, icône d&rsquo;installation de la barre d&rsquo;adresse.
 
+### Mises à jour
+
+Le service worker relit chaque fichier sur le serveur dès que l&rsquo;appareil est en ligne
+(stratégie « réseau d&rsquo;abord ») et l&rsquo;application relit l&rsquo;index à chaque retour au premier plan.
+Une modification poussée sur GitHub apparaît donc chez tous les utilisateurs à la prochaine ouverture,
+une à deux minutes après la publication. Rien à réinstaller.
+
+Le site porte une balise `noindex` : les moteurs de recherche ne l&rsquo;indexent pas,
+mais toute personne qui a l&rsquo;adresse peut le lire (dépôt public).
+
 ## Modifier un document
 
 Les contenus sont écrits en Markdown dans `content/` :
@@ -38,6 +49,7 @@ content/
   opioides.md          récepteurs opioïdes
   neurophysio.md       neurophysiologie
   tens.raw.html        cours TENS (fragment HTML, schémas inclus)
+  semaine.raw.html     semaine type (grille et tableau à modifier ensemble)
   figures/*.svg        schémas de la neurophysiologie
 ```
 

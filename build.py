@@ -19,6 +19,10 @@ DOCS = [
     dict(slug="neurophysio", source="neurophysio.md", title="Neurophysiologie de la douleur",
          sub="Du nocicepteur à la chronicisation : transduction, corne dorsale, sensibilisation centrale, contrôles descendants, cibles thérapeutiques.",
          tags=["Fondamentaux", "Cours"], icon="brain", updated="2026-11-03"),
+    # kind="orga" : page d'organisation, présentée à part des documents sur l'accueil
+    dict(slug="semaine", source="semaine.raw.html", title="Semaine type d’Interalgo", kind="orga",
+         sub="Hôpital de jour, consultations, bloc et temps institutionnel : l’organisation habituelle de la semaine, par demi-journée.",
+         tags=["Organisation", "Planning"], icon="calendar", updated="2026-12-09"),
 ]
 
 # ---------------------------------------------------------------- inline
@@ -323,6 +327,7 @@ for d in DOCS:
             entries.append({"id": hid, "t": ht, "p": title,
                             "x": striptags(chunks[j + 1] if j + 1 < len(chunks) else '')[:2400]})
     index.append({**{k: d[k] for k in ("slug", "title", "sub", "tags", "icon", "updated")},
+                  "kind": d.get("kind", "doc"),
                   "toc": [{"id": s, "t": t} for s, t in secs],
                   "sections": entries})
     print(f'{d["slug"]:12} {len(secs):2} sections  {len(body)//1024:4} Ko')

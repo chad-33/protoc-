@@ -15,6 +15,7 @@ const ICON = {
   zap: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/>',
   pill: '<path d="m10.5 20.5-7-7a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7Z"/><path d="m8.5 8.5 7 7"/>',
   atom: '<circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="10" ry="4.5"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(120 12 12)"/>',
+  calendar: '<rect x="3" y="4.5" width="18" height="16.5" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M7.5 13.5h3M13.5 13.5h3M7.5 17h3"/>',
   brain: '<path d="M9.5 3A2.5 2.5 0 0 1 12 5.5v13a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.1-3.1 2.5 2.5 0 0 1-.5-4.4A2.5 2.5 0 0 1 5.2 7a2.5 2.5 0 0 1 2-3.4A2.5 2.5 0 0 1 9.5 3Z"/><path d="M14.5 3A2.5 2.5 0 0 0 12 5.5v13a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.1-3.1 2.5 2.5 0 0 0 .5-4.4A2.5 2.5 0 0 0 18.8 7a2.5 2.5 0 0 0-2-3.4A2.5 2.5 0 0 0 14.5 3Z"/>'
 };
 const icon = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[n] || ICON.zap}</svg>`;
@@ -40,8 +41,19 @@ const coverArt = () => {
     <circle class="pt" cx="240" cy="96" r="16"/>${dots}</svg>`;
 };
 
+const isOrga = d => d.kind === 'orga';
+const card = d => `
+      <a class="card${isOrga(d) ? ' wide' : ''}" href="#${d.slug}">
+        ${icon(d.icon)}
+        <h3>${esc(d.title)}</h3>
+        <p>${esc(d.sub)}</p>
+        <div class="foot">${d.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}
+          <span class="label">${isOrga(d) ? 'Mise à jour ' + dateFr(d.updated) : d.toc.length + ' chapitres'}</span></div>
+      </a>`;
+
 function renderHome() {
-  const secs = DOCS.reduce((n, d) => n + d.toc.length, 0);
+  const docs = DOCS.filter(d => !isOrga(d)), orga = DOCS.filter(isOrga);
+  const secs = docs.reduce((n, d) => n + d.toc.length, 0);
   view.innerHTML = `
   <header class="hero"><div class="wrap">
     <div>
@@ -50,7 +62,7 @@ function renderHome() {
       <p class="lead">Protoc&rsquo; rassemble les cours et protocoles d&rsquo;Interalgo : consultables hors ligne,
          lisibles sur téléphone comme au bloc, imprimables en A4.</p>
       <div class="hero-meta">
-        <span class="label">${DOCS.length} documents</span>
+        <span class="label">${docs.length} documents</span>
         <span class="label">${secs} chapitres</span>
         <span class="label">Mise à jour ${dateFr(DOCS.map(d => d.updated).sort().at(-1))}</span>
       </div>
@@ -58,19 +70,20 @@ function renderHome() {
     <div class="art">${coverArt()}</div>
   </div></header>
 
+  ${orga.length ? `<section class="section alt tight"><div class="wrap">
+    <div class="sec-head"><div>
+      <div class="eyebrow">Organisation</div>
+      <h2>Le centre au quotidien</h2>
+    </div></div>
+    <div class="cards">${orga.map(card).join('')}</div>
+  </div></section>` : ''}
+
   <section class="section"><div class="wrap">
     <div class="sec-head"><div>
       <div class="eyebrow">Bibliothèque</div>
       <h2>Quatre documents de référence</h2>
     </div></div>
-    <div class="cards">${DOCS.map(d => `
-      <a class="card" href="#${d.slug}">
-        ${icon(d.icon)}
-        <h3>${esc(d.title)}</h3>
-        <p>${esc(d.sub)}</p>
-        <div class="foot">${d.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}
-          <span class="label">${d.toc.length} chapitres</span></div>
-      </a>`).join('')}
+    <div class="cards">${docs.map(card).join('')}
     </div>
   </div></section>
 
@@ -91,7 +104,7 @@ function renderHome() {
 /* ---------------------------------------------------------- document */
 async function html(slug) {
   if (!cache.has(slug)) {
-    const r = await fetch(`content/${slug}.html`);
+    const r = await fetch(`content/${slug}.html`, { cache: 'no-cache' });
     cache.set(slug, await r.text());
   }
   return cache.get(slug);
@@ -100,8 +113,14 @@ async function html(slug) {
 async function renderDoc(slug, anchor) {
   const d = DOCS.find(x => x.slug === slug);
   if (!d) return location.hash = '';
-  const i = DOCS.indexOf(d);
-  const prev = DOCS[(i - 1 + DOCS.length) % DOCS.length], next = DOCS[(i + 1) % DOCS.length];
+  const peers = DOCS.filter(x => isOrga(x) === isOrga(d));
+  const i = peers.indexOf(d);
+  const prev = peers[(i - 1 + peers.length) % peers.length], next = peers[(i + 1) % peers.length];
+  const nav = peers.length < 2 ? '' : `
+      <nav class="docnav">
+        <a href="#${prev.slug}"><span class="label">Document précédent</span><span class="t">${esc(prev.title)}</span></a>
+        <a href="#${next.slug}"><span class="label">Document suivant</span><span class="t">${esc(next.title)}</span></a>
+      </nav>`;
   const body = await html(slug);
   view.innerHTML = `
   <header class="doc-head"><div class="wrap">
@@ -109,17 +128,13 @@ async function renderDoc(slug, anchor) {
     <h1>${esc(d.title)}</h1>
     <p class="lead">${esc(d.sub)}</p>
     <div class="hero-meta">
-      <span class="label">${d.toc.length} chapitres</span>
+      ${isOrga(d) ? '' : `<span class="label">${d.toc.length} chapitres</span>`}
       <span class="label">Mise à jour ${dateFr(d.updated)}</span>
       <span class="label">Interalgo</span>
     </div>
   </div></header>
   <div class="doc">
-    <div class="docbody">${body}
-      <nav class="docnav">
-        <a href="#${prev.slug}"><span class="label">Document précédent</span><span class="t">${esc(prev.title)}</span></a>
-        <a href="#${next.slug}"><span class="label">Document suivant</span><span class="t">${esc(next.title)}</span></a>
-      </nav>
+    <div class="docbody">${body}${nav}
     </div>
     <nav class="rail" aria-label="Sommaire">
       <span class="label">Sommaire</span>
@@ -324,9 +339,23 @@ const setPlaceholder = () => {
 setPlaceholder();
 window.addEventListener('resize', setPlaceholder);
 
+/* ---------------------------------------------------------- mises à jour
+   Au retour dans l'application (téléphone sorti de veille, onglet réactivé),
+   on relit l'index : si un document a changé, on recharge l'affichage. */
+let STAMP = '';
+async function refresh() {
+  try {
+    const txt = await (await fetch('assets/index.json', { cache: 'no-cache' })).text();
+    if (!STAMP || txt === STAMP) return;
+    STAMP = txt; DOCS = JSON.parse(txt); cache.clear(); buildFlat();
+    const y = window.scrollY; await route(); window.scrollTo(0, y);
+  } catch (_) { /* hors ligne : on garde la version en cache */ }
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(); });
+
 /* ---------------------------------------------------------- démarrage */
-fetch('assets/index.json').then(r => r.json()).then(d => {
-  DOCS = d; buildFlat(); route();
+fetch('assets/index.json', { cache: 'no-cache' }).then(r => r.text()).then(t => {
+  STAMP = t; DOCS = JSON.parse(t); buildFlat(); route();
   if ('serviceWorker' in navigator && location.protocol.startsWith('http'))
     navigator.serviceWorker.register('sw.js').catch(() => {});
 }).catch(() => {

@@ -266,6 +266,31 @@ blockquote{margin:var(--s5) 0;padding:var(--s4) var(--s5);background:var(--peach
   border-left:3px solid var(--point);border-radius:var(--r-md);max-width:860px}
 blockquote > :last-child{margin-bottom:0}
 
+/* ---------- semaine type ---------- */
+.card.wide{max-width:none}
+.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s3);margin:var(--s5) 0 0}
+.wk-day{display:flex;flex-direction:column;gap:var(--s2)}
+.wk-day h4{margin:0 0 var(--s1);padding-bottom:var(--s2);border-bottom:1px solid var(--line);font-size:17px}
+.slot{flex:1;display:flex;flex-direction:column;gap:6px;min-height:132px;padding:var(--s4);
+  border:1px solid var(--line);border-left-width:3px;border-radius:var(--r-md);background:var(--raised)}
+.slot.full{min-height:calc(264px + var(--s2))}
+.slot .when{font:500 11px/16px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.slot .what{font-size:17px;line-height:24px;font-weight:500;color:var(--ink);text-wrap:balance}
+.slot .until{margin-top:auto;font:500 13px/18px var(--mono);color:var(--ink)}
+.s-hdj{background:var(--sage);border-left-color:var(--brand)}
+.s-cs{background:var(--peach);border-left-color:var(--point)}
+.s-bloc{background:var(--ink);border-color:var(--ink)}
+.s-bloc .what{color:light-dark(#FFFFFF,#0E1A1C)}
+.s-bloc .when{color:light-dark(#C9D8E1,#2B3A3D)}
+.s-inst{background:var(--info-soft);border-left-color:var(--pattern)}
+.wk-keys{grid-template-columns:repeat(4,minmax(0,1fr))}
+.wk-keys .card{border-left-width:3px}
+.wk-keys .card p{margin:0;color:var(--text)}
+.k-hdj{border-left-color:var(--brand)!important}
+.k-cs{border-left-color:var(--point)!important}
+.k-bloc{border-left-color:var(--ink)!important}
+.k-inst{border-left-color:var(--pattern)!important}
+
 /* ---------- doc footer nav ---------- */
 .docnav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:var(--s4);
   margin-top:var(--s9);padding-top:var(--s6);border-top:1px solid var(--line)}
@@ -299,6 +324,12 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
   .rail{display:none}
 }
 @media (max-width:960px){
+  .wk{grid-template-columns:1fr;gap:var(--s4)}
+  .wk-keys{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wk-day{display:grid;grid-template-columns:96px 1fr 1fr;align-items:stretch;gap:var(--s2)}
+  .wk-day h4{border:0;padding:var(--s3) 0 0;margin:0}
+  .slot,.slot.full{min-height:0}
+  .slot.full{grid-column:2 / 4}
   .hero .wrap{grid-template-columns:1fr;padding-top:var(--s7);padding-bottom:var(--s7)}
   .art{max-width:520px}
   .only-wide{display:none}
@@ -332,6 +363,12 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
   .stack td:first-child{font-size:17px;font-weight:600;padding-bottom:8px}
   .stack td:first-child::before{content:none}
   .stack td.num{text-align:left}
+  .wk-day{grid-template-columns:1fr 1fr}
+  .wk-keys{grid-template-columns:1fr}
+  .wk-day h4{grid-column:1 / -1;padding:0}
+  .slot.full{grid-column:1 / -1}
+  .slot{padding:var(--s3)}
+  .slot .what{font-size:16px;line-height:22px}
 }
 @media print{
   @page{size:A4;margin:16mm}
@@ -342,7 +379,20 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
   .docbody section{break-before:page;padding-top:0}
   .docbody section:first-child{break-before:avoid}
   h2,h3{break-after:avoid}
-  .tbl,.note,figure.fig,.card,.mode{break-inside:avoid}
+  .tbl,.note,figure.fig,.card,.mode,.wk{break-inside:avoid}
+  .wk{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:2.5mm}
+  .wk-day{display:flex!important;flex-direction:column}
+  .wk-day h4{grid-column:auto;border-bottom:1px solid var(--line);padding:0 0 2mm}
+  .slot.full{grid-column:auto}
+  .wk-keys{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:2.5mm;margin-top:5mm}
+  .wk-keys .card{padding:3mm;gap:1mm}
+  .wk-keys .card p{font-size:9.5pt;line-height:1.35}
+  .slot,.slot.full{min-height:0;padding:3mm}
+  .slot.full{min-height:44mm}
+  .slot{min-height:21mm}
+  .slot .what{font-size:10.5pt;line-height:1.3}
+  .wk-day h4{font-size:11pt}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   a{color:inherit;text-decoration:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
