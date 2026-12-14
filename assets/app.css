@@ -441,3 +441,9 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
 .fig.photo img{display:block;width:100%;height:auto}
 .fig.photo .credit{display:inline-block;margin-top:4px;font-size:12.5px;line-height:18px;color:var(--muted)}
 .fig.photo .credit a{color:var(--brand)}
+.sitests{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4);margin:var(--s5) 0}
+.sitests figure{margin:0;padding:var(--s3);background:var(--raised);border:1px solid var(--line);border-radius:var(--r-sm, 6px)}
+.sitests svg{display:block;width:100%;height:auto}
+.sitests figcaption{font-size:14px;line-height:20px;color:var(--text);margin-top:var(--s2)}
+.sitests figcaption strong{display:block;color:var(--ink);margin-bottom:2px}
+@media (max-width:560px){.sitests{grid-template-columns:1fr}}
