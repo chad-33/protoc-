@@ -19,6 +19,9 @@ DOCS = [
     dict(slug="neurophysio", source="neurophysio.md", title="Neurophysiologie de la douleur",
          sub="Du nocicepteur à la chronicisation : transduction, corne dorsale, sensibilisation centrale, contrôles descendants, cibles thérapeutiques.",
          tags=["Fondamentaux", "Cours"], icon="brain", updated="2026-11-03"),
+    dict(slug="rachis", source="rachis.raw.html", title="Rachis interventionnel",
+         sub="Facettes, nerf basivertébral, gestes intradiscaux et sacro-iliaque : sémiologie, imagerie, sélection, technique et niveau de preuve.",
+         tags=["Interventionnel", "Rachis", "Cours"], icon="spine", updated="2026-12-14"),
     # kind="orga" : page d'organisation, présentée à part des documents sur l'accueil
     dict(slug="semaine", source="semaine.raw.html", title="Semaine type d’Interalgo", kind="orga",
          sub="Hôpital de jour, consultations, bloc et temps institutionnel : l’organisation habituelle de la semaine, par demi-journée.",
