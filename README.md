@@ -14,6 +14,7 @@ s&rsquo;installe sur iPhone et sur Mac comme une application, et reste consultab
 | Protocole médicamenteux — douleur chronique, transitionnelle et neuropathique | 7 | 23 novembre 2026 |
 | Récepteurs opioïdes — pharmacodynamie et applications périopératoires | 9 | 30 novembre 2026 |
 | Neurophysiologie de la douleur | 10 | 3 novembre 2026 |
+| Lombalgie chronique de l&rsquo;adulte (revue AFP 2024 et recommandations récentes) | 13 | 14 décembre 2026 |
 | Rachis interventionnel (facettes, nerf basivertébral, intradiscal, sacro-iliaque) | 8 | 14 décembre 2026 |
 | Semaine type d&rsquo;Interalgo (organisation) | 2 | 9 décembre 2026 |
 
@@ -50,6 +51,7 @@ content/
   opioides.md          récepteurs opioïdes
   neurophysio.md       neurophysiologie
   tens.raw.html        cours TENS (fragment HTML, schémas inclus)
+  lombalgie.raw.html   cours lombalgie chronique (fragment HTML)
   rachis.raw.html      cours rachis interventionnel (fragment HTML, schémas inclus)
   semaine.raw.html     semaine type (grille et tableau à modifier ensemble)
   figures/*.svg        schémas de la neurophysiologie

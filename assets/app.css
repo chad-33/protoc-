@@ -451,3 +451,47 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
 .extlink .iconbtn{width:auto;padding:0 16px;gap:8px;text-decoration:none;font-weight:600}
 .extlink .iconbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .extlink .src{margin:0}
+/* Lombalgie chronique : grades, verdicts, drapeaux, frise, algorithme */
+.grade{display:inline-block;font:600 12px/20px var(--mono);letter-spacing:.04em;padding:0 8px;border-radius:3px;white-space:nowrap}
+.grade-b{background:var(--info-soft);color:var(--info)}
+.grade-c{background:var(--peach);color:var(--ink)}
+.verdict{display:inline-block;font:500 12px/20px var(--mono);letter-spacing:.04em;padding:0 8px;border-radius:3px}
+.v-for{background:var(--ok-soft);color:var(--ok)}
+.v-ag{background:var(--warn-soft);color:var(--warn)}
+.v-unc{background:var(--info-soft);color:var(--info)}
+.v-na{color:var(--muted);padding-left:0}
+.flags{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:var(--s3);margin:var(--s4) 0 var(--s5)}
+.flag{background:var(--raised);border:1px solid var(--line);border-top:3px solid var(--point);border-radius:var(--r-md);padding:14px 16px}
+.flag b{display:block;font:600 24px/28px var(--mono);color:var(--point);margin-bottom:4px}
+.flag span{display:block;font-size:15px;line-height:21px}
+.flag.y{border-top-color:var(--pattern)}
+.flag.y b{color:var(--info)}
+.tl{list-style:none;padding:0;margin:var(--s5) 0 var(--s2);max-width:860px;border-left:2px solid var(--brand)}
+.tl li{position:relative;padding:0 0 var(--s5) 28px;margin:0}
+.tl li:last-child{padding-bottom:4px}
+.tl li::before{content:"";position:absolute;left:-8px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--raised);border:2px solid var(--brand)}
+.tl li.hl::before{background:var(--point);border-color:var(--point)}
+.tl .when{display:block;font:500 12px/16px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--brand-strong);margin-bottom:4px}
+.tl h4{margin:0 0 4px}
+.tl p{margin:0;font-size:15px;line-height:23px}
+.flow{max-width:920px;margin:var(--s5) 0 var(--s2)}
+.step{background:var(--raised);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--r-md);padding:18px 22px}
+.step.red{border-left-color:var(--point)}
+.step.ink{border-left-color:var(--ink)}
+.step .label{display:block;margin-bottom:6px}
+.step h4{margin:0 0 6px}
+.step p,.step ul{margin:0;font-size:15px;line-height:23px}
+.flow .arrow{display:flex;align-items:center;gap:12px;height:36px;padding-left:28px;font:500 11px/16px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.flow .arrow::before{content:"";flex:none;width:2px;height:100%;background:var(--line-control)}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.tri>div{border-radius:var(--r-md);padding:12px 14px;font-size:14px;line-height:21px}
+.tri .k{display:block;font:600 13px/18px var(--sans);margin-bottom:4px}
+.t-for{background:var(--ok-soft)}.t-for .k{color:var(--ok)}
+.t-ag{background:var(--warn-soft)}.t-ag .k{color:var(--warn)}
+.t-unc{background:var(--info-soft)}.t-unc .k{color:var(--info)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:var(--s4);margin:var(--s4) 0 var(--s5)}
+.two .card h4{margin:0 0 8px}
+.two .card ul{margin:0;font-size:15px;line-height:23px}
+@media (max-width:760px){.split,.tri{grid-template-columns:1fr}}
+@media print{.flag,.step,.tl li{break-inside:avoid}}
