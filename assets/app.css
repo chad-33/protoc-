@@ -447,3 +447,7 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
 .sitests figcaption{font-size:14px;line-height:20px;color:var(--text);margin-top:var(--s2)}
 .sitests figcaption strong{display:block;color:var(--ink);margin-bottom:2px}
 @media (max-width:560px){.sitests{grid-template-columns:1fr}}
+.extlink{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);margin:var(--s3) 0 var(--s5)}
+.extlink .iconbtn{width:auto;padding:0 16px;gap:8px;text-decoration:none;font-weight:600}
+.extlink .iconbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.extlink .src{margin:0}
