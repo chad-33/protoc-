@@ -17,6 +17,7 @@ s&rsquo;installe sur iPhone et sur Mac comme une application, et reste consultab
 | Lombalgie chronique de l&rsquo;adulte (revue AFP 2024 et recommandations récentes) | 13 | 14 décembre 2026 |
 | Rachis interventionnel (facettes, nerf basivertébral, intradiscal, sacro-iliaque) | 8 | 14 décembre 2026 |
 | Examen de l&rsquo;épaule appliqué à l&rsquo;interventionnel | 12 | 15 décembre 2026 |
+| Examen sémiologique du rachis appliqué à l&rsquo;interventionnel | 14 | 15 décembre 2026 |
 | Semaine type d&rsquo;Interalgo (organisation) | 2 | 9 décembre 2026 |
 
 ## Mise en ligne
@@ -55,6 +56,7 @@ content/
   lombalgie.raw.html   cours lombalgie chronique (fragment HTML)
   rachis.raw.html      cours rachis interventionnel (fragment HTML, schémas inclus)
   epaule.raw.html      cours examen de l'épaule (fragment HTML, schémas inclus)
+  semiologie.raw.html  cours examen sémiologique du rachis (fragment HTML, planches de Gray)
   semaine.raw.html     semaine type (grille et tableau à modifier ensemble)
   figures/*.svg        schémas de la neurophysiologie
 ```

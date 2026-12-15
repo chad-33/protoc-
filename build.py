@@ -28,6 +28,9 @@ DOCS = [
     dict(slug="epaule", source="epaule.raw.html", title="Examen de l’épaule appliqué à l’interventionnel",
          sub="Interrogatoire, mobilité active et passive, tests de la coiffe, de la capsule, de l’acromio-claviculaire et du long biceps, pièges cervicaux et neurologiques, innervation et cibles des blocs.",
          tags=["Interventionnel", "Épaule", "Cours"], icon="shoulder", updated="2026-12-15"),
+    dict(slug="semiologie", source="semiologie.raw.html", title="Examen sémiologique du rachis",
+         sub="De la plainte au geste : anatomie fonctionnelle et planches de Gray, interrogatoire, examen neurologique, tests facettaires, sacro-iliaques et cervicaux, imitateurs, choix du bloc diagnostique et du geste.",
+         tags=["Sémiologie", "Rachis", "Anatomie", "Cours"], icon="stethoscope", updated="2026-12-15"),
     # kind="orga" : page d'organisation, présentée à part des documents sur l'accueil
     dict(slug="semaine", source="semaine.raw.html", title="Semaine type d’Interalgo", kind="orga",
          sub="Hôpital de jour, consultations, bloc et temps institutionnel : l’organisation habituelle de la semaine, par demi-journée.",
