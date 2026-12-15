@@ -495,3 +495,77 @@ footer.site p{font-size:15px;line-height:23px;margin:var(--s2) 0 0;max-width:68c
 .two .card ul{margin:0;font-size:15px;line-height:23px}
 @media (max-width:760px){.split,.tri{grid-template-columns:1fr}}
 @media print{.flag,.step,.tl li{break-inside:avoid}}
+/* ---------- examen de l'épaule (cours illustré, classes portées par .ep) ---------- */
+.ep{--line-c:var(--line-control)}
+.ep .keys{margin:var(--s5) 0 0}
+.ep .keys.k5{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.ep .keys.k3{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.ep .keys.k2{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.ep .card{gap:var(--s2)}
+.ep .card p,.ep .card li{color:var(--text)}
+.ep .card ul{font-size:15px;line-height:23px;margin:0;padding-left:18px}
+.ep .card h4{margin:var(--s2) 0 0}
+.ep .card>.ic{width:26px;height:26px;margin-bottom:var(--s1)}
+.ep .ic{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ep .card .ic{stroke:var(--brand)}
+.ep .steps{list-style:none;padding:0;margin:var(--s5) 0 var(--s2);max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:var(--s3)}
+.ep .step{margin:0;padding:var(--s4);border:1px solid var(--line);border-top:3px solid var(--brand)}
+.ep .step .num{font:500 12px/16px var(--mono);letter-spacing:.1em;color:var(--brand-strong)}
+.ep .step h4{margin:var(--s2) 0 6px}
+.ep .step p{font-size:15px;line-height:22px;margin:0}
+.ep .tests{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--s4);margin:var(--s5) 0}
+.ep .tests .card{padding:var(--s4)}
+.ep .tests svg{display:block;width:100%;min-width:0;height:auto;background:var(--surface);border-radius:var(--r-md);margin-bottom:var(--s2)}
+.ep .tests p{font-size:15px;line-height:22px}
+.ep .tests svg .lab{font-size:8px}
+.ep .mapgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:var(--s6);align-items:start;margin:var(--s4) 0}
+.ep .legend-n{list-style:none;padding:0;margin:0;max-width:none}
+.ep .legend-n li{display:flex;gap:var(--s3);align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:22px;margin:0}
+.ep .legend-n li:last-child{border-bottom:0}
+.ep .legend-n .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:light-dark(#fff,#111A1D);font:600 12px/24px var(--sans);text-align:center}
+.ep .legend-n.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:var(--s6);margin-top:var(--s4)}
+.ep .fig2>div:not(.scroll)>svg{min-width:0}
+.ep .fig2.wide{margin:var(--s4) 0}
+.ep .fig2.wide .scroll svg{min-width:600px;max-width:780px;margin:0 auto}
+.ep .fig2.wide .scroll svg[aria-labelledby=algo-t]{min-width:680px;max-width:none}
+.ep .fig2.wide .scroll svg[aria-labelledby=gon-t]{min-width:0;max-width:560px}
+.ep .cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 var(--s6)}
+.ep .check{max-width:none}
+.ep .journal td{height:40px}
+.ep .journal td+td{border-left:1px solid var(--line)}
+.ep sup.r{font:500 11px/1 var(--mono);color:var(--brand-strong);padding:0 1px}
+.ep td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ep .lab.sm{font-size:11px}.ep .lab.inv{fill:light-dark(#fff,#111A1D)}
+.ep .body{fill:var(--sage);stroke:var(--brand);stroke-width:1.5;stroke-linejoin:round}
+.ep .bone{fill:none;stroke:var(--line-c);stroke-width:1.5;stroke-linecap:round}
+.ep .bonept{fill:var(--line-c)}.ep .bonering{fill:none;stroke:var(--line-c);stroke-width:1.5}
+.ep .lead{stroke:var(--muted);stroke-width:1;fill:none}
+.ep .mk{fill:var(--ink)}.ep .mkt{font:600 12px/1 var(--sans);fill:light-dark(#fff,#111A1D);text-anchor:middle;dominant-baseline:central}
+.ep .kp{fill:var(--ink)}
+.ep .band{fill:none;stroke:var(--ink);stroke-width:13;stroke-linecap:round;opacity:.78}
+.ep .zone{fill:var(--brand);stroke:var(--brand-strong);stroke-width:1.2}
+.ep .zoneb{fill:none;stroke:var(--brand);stroke-opacity:.35;stroke-width:16;stroke-linecap:round}
+.ep .mq{fill:none;stroke:var(--brand);stroke-linecap:round;stroke-linejoin:round}.ep .mqh{fill:var(--brand)}
+.ep .arr{stroke:var(--ink);stroke-width:2.4;stroke-linecap:round}.ep .arrh{fill:var(--ink)}
+.ep .arr2{stroke:var(--muted);stroke-width:1.8;stroke-linecap:round}.ep .arr2h{fill:var(--muted)}
+.ep .arrdash{fill:none;stroke:var(--muted);stroke-width:1.4;stroke-dasharray:5 4}
+.ep .arcm{fill:none;stroke:var(--muted);stroke-width:1.4;stroke-dasharray:3 4}
+.ep .arcp{fill:none;stroke:var(--point);stroke-width:5;stroke-linecap:round}
+.ep .zsp{fill:var(--peach);opacity:.75}.ep .zse{fill:var(--sage);opacity:.9}
+.ep .grid{stroke:var(--line);stroke-width:1}.ep .axis{stroke:var(--line-c);stroke-width:1.2}
+.ep .dotf{fill:var(--ink)}.ep .doth{fill:var(--raised);stroke:var(--ink);stroke-width:1.6}
+.ep .fb-i{fill:var(--ink)}.ep .fb-l{fill:var(--raised);stroke:var(--line);stroke-width:1.2}
+.ep .fb{fill:var(--raised);stroke:var(--line-c);stroke-width:1.2}
+.ep .fb-p{fill:var(--peach);stroke:light-dark(#D9B8A6,#5A3A2C);stroke-width:1.2}
+.ep .fb-b{fill:var(--sage);stroke:var(--brand);stroke-width:1.2}
+.ep path.flow,.ep line.flow{fill:none;stroke:var(--muted);stroke-width:1.5;max-width:none;margin:0}.ep .flowh{fill:var(--muted)}
+.ep .secs{fill:var(--brand);fill-opacity:.25;stroke:var(--brand);stroke-width:1.2}
+.ep .secp{fill:var(--point);fill-opacity:.28;stroke:var(--point);stroke-width:1.2}
+.ep .q-ssn{fill:var(--brand)}.ep .q-axp{fill:var(--pattern);fill-opacity:.6}.ep .q-sub{fill:var(--peach)}.ep .q-axa{fill:var(--ink)}
+.ep .glen{fill:none;stroke:var(--line-c);stroke-width:2}
+.ep .spine{fill:light-dark(#F1DCD1,#3A2A23);stroke:var(--line-c);stroke-width:1.2}
+.ep .hum{fill:var(--raised);stroke:var(--line-c);stroke-width:1.4}
+.ep .nerve{fill:none;stroke:var(--point);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.ep .nerve.thin{stroke-width:2}.ep .nerve.ax{stroke:var(--ink)}.ep .nerve.dashn{stroke-dasharray:5 4}
+.ep .tg{fill:var(--raised);stroke:var(--ink);stroke-width:2}
+@media print{.ep .tests{grid-template-columns:repeat(3,1fr)}.ep .card,.ep .step,.ep figure,.ep .legend-n li,.ep tr{break-inside:avoid}}

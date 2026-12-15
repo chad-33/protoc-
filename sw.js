@@ -2,14 +2,14 @@
    Stratégie « réseau d'abord » : en ligne, chaque fichier est relu sur le serveur
    (revalidé, sans copie périmée), puis copié dans le cache ; hors ligne, la copie sert.
    Les mises à jour publiées apparaissent donc à la prochaine ouverture, sans rien faire. */
-const V = 'protoc-v6';
+const V = 'protoc-v7';
 const ASSETS = [
   '.', 'index.html', 'manifest.webmanifest',
   'assets/app.css', 'assets/app.js', 'assets/logo.js', 'assets/index.json',
   'assets/icon.svg', 'assets/icon-180.png', 'assets/icon-192.png',
   'assets/fonts/inter.woff2', 'assets/fonts/mono.woff2',
   'content/tens.html', 'content/protocole.html', 'content/opioides.html', 'content/neurophysio.html',
-  'content/semaine.html', 'content/rachis.html', 'content/lombalgie.html',
+  'content/semaine.html', 'content/rachis.html', 'content/lombalgie.html', 'content/epaule.html',
   'content/figures/rachis-irm-facette-ziegeler.jpg', 'content/figures/rachis-irm-modic-ahmadifard.jpg',
   'content/figures/rachis-irm-modic-ziegeler.jpg', 'content/figures/rachis-irm-sacroiliaque-ziegeler.jpg'
 ];
